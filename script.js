@@ -309,11 +309,14 @@ document.querySelector("#paymentMade").addEventListener("click", () => {
   const fullName = document.querySelector('[name="fullName"]').value;
   const email = document.querySelector('[name="email"]').value;
   const phone = document.querySelector('[name="phone"]').value;
+  const invitationCode = document.querySelector('[name="invitationCode"]').value.trim() || "None";
   const message =
-    `Welcome! I have made my ${plan} plan payment.\n` +
+    `Hello! I have completed payment for the ${plan} plan.\n` +
     `Name: ${fullName}\nEmail: ${email}\nPhone: ${phone}\n` +
-    `Payment evidence will be uploaded here.`;
+    `Invitation code: ${invitationCode}\n` +
+    `I am attaching my payment evidence for verification.`;
 
-  navigator.clipboard?.writeText(message).catch(() => {});
-  window.location.href = "https://t.me/BigTee004";
+  const telegramUrl = new URL("https://t.me/BigTee004");
+  telegramUrl.searchParams.set("text", message);
+  window.location.assign(telegramUrl.toString());
 });
