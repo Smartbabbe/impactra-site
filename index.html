@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#064c89">
+  <title>IMPACTRA Africa | Official Website</title>
+  <meta name="description" content="Discover IMPACTRA programmes in Nigeria and beyond. Explore business support, scholarships, rent relief, remote jobs and ways to help families.">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container header-row">
+      <a class="brand" href="#" aria-label="IMPACTRA home">
+        <img src="assets/mark.png" alt="">
+        <span>IMPACTRA</span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-button" type="button" aria-label="Switch color theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+        </button>
+        <a class="header-cta" href="#plans">Get started <span aria-hidden="true">→</span></a>
+        <a class="sign-in" href="#sign-in">Sign in</a>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="site-menu" id="siteMenu" aria-label="Main navigation">
+        <a href="#home" data-route="home">Home</a>
+        <a href="#about" data-route="about">About</a>
+        <a href="#programmes" data-route="programmes">Support programmes</a>
+        <a href="#plans" data-route="plans">Membership plans</a>
+        <a href="#remote-jobs" data-route="remote-jobs">Remote jobs</a>
+        <a href="#activities" data-route="activities">Activities</a>
+        <a href="#getting-started" data-route="getting-started">Getting started</a>
+        <a href="#faq" data-route="faq">FAQ</a>
+        <a href="#donate" data-route="donate">Donate</a>
+        <a href="#support" data-route="support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Community &amp; empowerment</p>
+        <h1>Your next step<br><em>starts here.</em></h1>
+        <p class="hero-copy">Need help with rent, school fees or a business idea? Explore IMPACTRA programmes and see what you can apply for.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#plans">Choose a plan <span aria-hidden="true">→</span></a>
+          <a class="secondary-button" href="#donate">Donate</a>
+          <button class="how-button" type="button" id="howButton">
+            <span class="play-circle"><span class="play-icon"></span></span>
+            How it works
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="container quick-wrap">
+      <nav class="quick-actions" aria-label="Popular programmes">
+        <a href="#support">
+          <span class="quick-icon coral">♡</span>
+          <span><strong>Get support</strong><small>Help with everyday needs</small></span>
+          <span class="chevron">›</span>
+        </a>
+        <a href="#programmes">
+          <span class="quick-icon teal">▣</span>
+          <span><strong>Grow a business</strong><small>Funding for entrepreneurs</small></span>
+          <span class="chevron">›</span>
+        </a>
+        <a href="#jobs">
+          <span class="quick-icon teal">▱</span>
+          <span><strong>Find work</strong><small>Remote job opportunities</small></span>
+          <span class="chevron">›</span>
+        </a>
+      </nav>
+    </div>
+
+    <section class="plans container" id="plans">
+      <p class="section-label">Membership plans</p>
+      <h2>Choose the plan that fits you</h2>
+      <div class="plan-grid">
+        <article class="plan-card">
+          <p class="plan-name">Magnate</p>
+          <h3><span>₦</span>9,500</h3>
+          <p>Start with access to selected IMPACTRA programmes and member support.</p>
+          <button type="button" class="plan-button" data-plan="Magnate">Subscribe to Magnate</button>
+        </article>
+        <article class="plan-card featured">
+          <p class="popular-label">Most popular</p>
+          <p class="plan-name">Tycoon</p>
+          <h3><span>₦</span>16,500</h3>
+          <p>Get wider access to selected IMPACTRA programmes and opportunities.</p>
+          <button type="button" class="plan-button" data-plan="Tycoon">Subscribe to Tycoon</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="programmes container" id="programmes">
+      <p class="section-label">Explore our programmes</p>
+      <h2>Support for every step of your journey</h2>
+      <div class="programme-grid">
+        <article class="programme-card">
+          <span class="card-icon">♥</span>
+          <h3>Life support</h3>
+          <p>Find help with medical bills, school fees or an urgent personal need.</p>
+          <a href="#support">Learn more →</a>
+        </article>
+        <article class="programme-card">
+          <span class="card-icon">▣</span>
+          <h3>Business empowerment</h3>
+          <p>Explore funding to start or expand a small business.</p>
+          <a href="#support">Learn more →</a>
+        </article>
+        <article class="programme-card">
+          <span class="card-icon">▱</span>
+          <h3>Work Life</h3>
+          <p>Explore part-time and full-time remote job opportunities.</p>
+          <a href="#jobs">Learn more →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="public-page" id="routePage" hidden></section>
+
+  <aside class="cookie-card" id="cookieCard" aria-label="Cookie notice">
+    <button class="cookie-close" type="button" aria-label="Dismiss cookie notice">×</button>
+    <h3>Scam alert</h3>
+    <p>Check the address before paying. Our official domain is <strong>impactraafrica.com.ng</strong>. <a href="#scam-alert">Read alert</a></p>
+    <p>May we use a 24-hour cookie to count visits?</p>
+    <p><a href="#privacy">Privacy</a></p>
+    <div class="cookie-actions">
+      <button type="button" id="declineCookie">Decline</button>
+      <button type="button" id="acceptCookie">Accept</button>
+    </div>
+  </aside>
+
+  <a class="help-button" href="#support" aria-label="Contact support">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9 9 0 0 0-9 9v7a2 2 0 0 0 2 2h2v-7H5a7 7 0 0 1 14 0h-2v7h2v-1.2c0 1.2-1.8 2.2-3.8 2.2H14v2h1.2c3.3 0 5.8-1.8 5.8-4.2V11a9 9 0 0 0-9-9Z"/></svg>
+  </a>
+
+  <dialog id="howDialog">
+    <div class="dialog-heading">
+      <h2>How IMPACTRA works</h2>
+      <button type="button" id="closeDialog" aria-label="Close">×</button>
+    </div>
+    <ol>
+      <li><strong>Find a programme</strong><span>Choose what you need, from school fees to business support.</span></li>
+      <li><strong>Check access</strong><span>Compare plans and read the conditions before you decide.</span></li>
+      <li><strong>Track a request</strong><span>Follow your application from your member dashboard.</span></li>
+    </ol>
+  </dialog>
+
+  <dialog class="signup-dialog" id="signupDialog">
+    <div class="dialog-heading">
+      <div>
+        <p class="section-label">Create your account</p>
+        <h2 id="signupTitle">Join IMPACTRA</h2>
+      </div>
+      <button type="button" id="closeSignup" aria-label="Close">×</button>
+    </div>
+
+    <form id="signupForm">
+      <input type="hidden" id="selectedPlan" name="plan" value="">
+      <div class="form-grid">
+        <label>Full name
+          <input type="text" name="fullName" autocomplete="name" required>
+        </label>
+        <label>Email
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label>Phone number
+          <input type="tel" name="phone" autocomplete="tel" required>
+        </label>
+        <label>Password
+          <input type="password" name="password" minlength="6" autocomplete="new-password" required>
+        </label>
+        <label>Confirm password
+          <input type="password" name="confirmPassword" minlength="6" autocomplete="new-password" required>
+        </label>
+        <label>Invitation code (if any)
+          <input type="text" name="invitationCode">
+        </label>
+      </div>
+      <label class="consent">
+        <input type="checkbox" name="privacy" required>
+        <span>I accept the <a href="#privacy">Privacy Policy</a> and <a href="#terms">Terms &amp; Conditions</a>.</span>
+      </label>
+      <p class="form-error" id="formError" role="alert"></p>
+      <button class="submit-button" type="submit">Continue to payment</button>
+    </form>
+
+    <section class="payment-step" id="paymentStep" hidden>
+      <p class="payment-badge">Payment details</p>
+      <h2>Welcome, <span id="welcomeName"></span>!</h2>
+      <p class="payment-intro">Use the account below to pay for your <strong id="paymentPlan"></strong> plan.</p>
+      <div class="account-details">
+        <div><span>Bank</span><strong>Moniepoint MCB</strong></div>
+        <div><span>Account number</span><strong id="accountNumber">9021814773</strong></div>
+        <div><span>Account name</span><strong>Blessing Israel Okon</strong></div>
+      </div>
+      <div class="submission-summary" id="submissionSummary"></div>
+      <button class="submit-button" type="button" id="paymentMade">I have made the payment</button>
+      <p class="telegram-note">You will be redirected to Telegram to upload your payment evidence.</p>
+    </section>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
