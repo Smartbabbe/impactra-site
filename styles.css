@@ -120,8 +120,9 @@ header {
 .ticker-toggle { flex: none; width: 40px; height: 40px; margin-right: max(4%, calc((100vw - 1200px) / 2)); border: 1px solid #d6e3e9; border-radius: 50%; background: #fff; color: var(--brand); font-weight: 900; }
 @keyframes benefit-scroll { to { transform: translateX(-50%); } }
 body.benefits-paused .benefit-items { animation-play-state: paused; }
-.impact-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; padding-top: 28px; padding-bottom: 14px; }
-.impact-stats div { display: grid; gap: 4px; }
+.impact-stats-region { padding: 22px 0 16px; border-block: 1px solid #dbe5ea; background: #f1f7f9; }
+.impact-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding-top: 8px; padding-bottom: 8px; }
+.impact-stats > div { display: grid; align-content: center; gap: 7px; min-height: 135px; padding: 18px 20px; border: 1px solid #d3dfe5; border-radius: 22px; background: rgba(255,255,255,.48); }
 .impact-stats strong { color: var(--brand); font-size: 30px; line-height: 1.1; }
 .impact-stats span { color: var(--muted); font-size: 14px; }
 .impact-stats p { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 13px; }
@@ -230,6 +231,7 @@ body.benefits-paused .benefit-items { animation-play-state: paused; }
 .payment-badge { display: inline-block; margin: 0 0 10px; padding: 6px 10px; border-radius: 18px; background: #edf5f8; color: var(--brand); font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: 1px; }
 .payment-step h2 { margin-bottom: 8px; }
 .payment-intro { color: var(--muted); }
+.payment-warning { margin: 14px 0; border: 1px solid #e5a33b; border-radius: 12px; background: #fff5df; padding: 12px 14px; color: #704500; line-height: 1.5; }
 .account-details { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0; }
 .account-details div { min-width: 0; border: 1px solid var(--line); border-radius: 14px; background: #fbfcfd; padding: 14px; }
 .account-details span, .account-details strong { display: block; }

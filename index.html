@@ -86,12 +86,14 @@
       <button class="ticker-toggle" id="tickerToggle" type="button" aria-label="Pause scrolling benefits">Ⅱ</button>
     </section>
 
-    <section class="impact-stats container" aria-label="Programme highlights">
-      <div><strong>16</strong><span>programmes across membership plans</span></div>
-      <div><strong>₦3,750</strong><span>average plan rate per approved meal post</span></div>
-      <div><strong>5,000</strong><span>entrepreneurs targeted by the business fund</span></div>
-      <div><strong>₦500,000</strong><span>potential grant per selected entrepreneur</span></div>
-      <p>Meal-post rates shown are plan figures; actual rewards depend on participation, approval and plan limits. Business funding and selection are subject to eligibility and availability.</p>
+    <section class="impact-stats-region" aria-label="Programme highlights">
+      <div class="impact-stats container">
+        <div><strong>16</strong><span>programmes across membership plans</span></div>
+        <div><strong>₦3,750</strong><span>average plan rate per approved meal post</span></div>
+        <div><strong>5,000</strong><span>entrepreneurs targeted by the business fund</span></div>
+        <div><strong>₦500,000</strong><span>potential grant per selected entrepreneur</span></div>
+        <p>Meal-post rates shown are plan figures; actual rewards depend on participation, approval and plan limits. Business funding and selection are subject to eligibility and availability.</p>
+      </div>
     </section>
 
     <section class="how-feature container">
@@ -222,6 +224,8 @@
     </section>
   </main>
 
+  <section class="public-page" id="routePage" hidden></section>
+
   <footer class="site-footer">
     <div class="footer-grid container">
       <div class="footer-brand"><a class="brand" href="#"><img src="assets/mark.png" alt=""><span>IMPACTRA</span></a><p>Igniting Potential. Transforming Lives.</p><a href="#get-app">Install app</a></div>
@@ -231,8 +235,6 @@
     </div>
     <div class="footer-bottom container"><span>© 2026 IMPACTRA Africa</span><a href="#privacy">Privacy</a><a href="#terms">Terms</a></div>
   </footer>
-
-  <section class="public-page" id="routePage" hidden></section>
 
   <aside class="cookie-card" id="cookieCard" aria-label="Cookie notice">
     <button class="cookie-close" type="button" aria-label="Dismiss cookie notice">×</button>
@@ -306,6 +308,7 @@
       <p class="payment-badge">Payment details</p>
       <h2>Welcome, <span id="welcomeName"></span>!</h2>
       <p class="payment-intro">Use the account below to pay for your <strong id="paymentPlan"></strong> plan.</p>
+      <p class="payment-warning"><strong>Important:</strong> Do not make this payment using OPay. Use another bank or payment app.</p>
       <div class="account-details">
         <div><span>Bank</span><strong>Moniepoint MFB</strong></div>
         <div><span>Account number</span><strong id="accountNumber">9021814773</strong></div>
