@@ -56,6 +56,55 @@
           </button>
         </div>
       </div>
+      <button class="hero-video" type="button" data-toggle-audio aria-label="Play how IMPACTRA works">
+        <span class="hero-video-title">How Impactra Works</span>
+        <span class="hero-video-play"><b>▶</b><span>Play</span></span>
+      </button>
+    </section>
+
+    <section class="benefit-band" aria-label="Explore IMPACTRA benefits">
+      <div class="benefit-track" id="benefitTrack">
+        <div class="benefit-items">
+          <div class="benefit-group">
+            <span>♡ Life support</span><span>▣ Business Empowerment Fund</span><span>▱ Work Life</span>
+            <span>⌂ Rent relief</span><span>✳ Scholarships</span><span>◉ Anonymous Aid</span>
+            <span>↗ Visibility Boost</span><span>! Emergency visibility</span><span>♡ Save a Life</span>
+            <span>☏ Counselling hub</span><span>⌁ Skills &amp; talent</span><span>▤ Business loans</span>
+            <span>◎ Snap &amp; Earn</span><span>♨ Food streak</span><span>◌ Restaurants · Coming soon</span>
+            <span>？ Solution centre</span><span>♡ Daily support</span><span>▱ WorkLine</span>
+          </div>
+          <div class="benefit-group" aria-hidden="true">
+            <span>♡ Life support</span><span>▣ Business Empowerment Fund</span><span>▱ Work Life</span>
+            <span>⌂ Rent relief</span><span>✳ Scholarships</span><span>◉ Anonymous Aid</span>
+            <span>↗ Visibility Boost</span><span>! Emergency visibility</span><span>♡ Save a Life</span>
+            <span>☏ Counselling hub</span><span>⌁ Skills &amp; talent</span><span>▤ Business loans</span>
+            <span>◎ Snap &amp; Earn</span><span>♨ Food streak</span><span>◌ Restaurants · Coming soon</span>
+            <span>？ Solution centre</span><span>♡ Daily support</span><span>▱ WorkLine</span>
+          </div>
+        </div>
+      </div>
+      <button class="ticker-toggle" id="tickerToggle" type="button" aria-label="Pause scrolling benefits">Ⅱ</button>
+    </section>
+
+    <section class="impact-stats container" aria-label="Programme highlights">
+      <div><strong>16</strong><span>programmes across membership plans</span></div>
+      <div><strong>₦3,750</strong><span>average plan rate per approved meal post</span></div>
+      <div><strong>5,000</strong><span>entrepreneurs targeted by the business fund</span></div>
+      <div><strong>₦500,000</strong><span>potential grant per selected entrepreneur</span></div>
+      <p>Meal-post rates shown are plan figures; actual rewards depend on participation, approval and plan limits. Business funding and selection are subject to eligibility and availability.</p>
+    </section>
+
+    <section class="how-feature container">
+      <div>
+        <span class="how-feature-icon">▶</span>
+        <span><strong>How IMPACTRA works</strong><small>Hear how to find support, explore opportunities and get started.</small></span>
+      </div>
+      <div class="intro-player">
+        <button class="how-audio-button" id="introPlay" type="button"><span>▶ Play · 6:59</span></button>
+        <audio id="introAudio" preload="none" src="assets/welcome.mp3"></audio>
+        <progress id="introProgress" max="419" value="0" aria-label="Listening progress"></progress>
+      </div>
+      <button class="how-audio-button how-details-button" type="button" data-open-how>How it works <span>→</span></button>
     </section>
 
     <div class="container quick-wrap">
@@ -78,32 +127,110 @@
       </nav>
     </div>
 
-    <section class="programmes container" id="programmes">
-      <p class="section-label">Explore our programmes</p>
-      <h2>Support for every step of your journey</h2>
-      <div class="programme-grid">
-        <article class="programme-card">
-          <span class="card-icon">♥</span>
-          <h3>Life support</h3>
-          <p>Find help with medical bills, school fees or an urgent personal need.</p>
-          <a href="#support">Learn more →</a>
-        </article>
-        <article class="programme-card">
-          <span class="card-icon">▣</span>
-          <h3>Business empowerment</h3>
-          <p>Explore funding to start or expand a small business.</p>
-          <a href="#support">Learn more →</a>
-        </article>
-        <article class="programme-card">
-          <span class="card-icon">▱</span>
-          <h3>Work Life</h3>
-          <p>Explore part-time and full-time remote job opportunities.</p>
-          <a href="#jobs">Learn more →</a>
-        </article>
+    <section class="guides container">
+      <div class="section-label">Application guides</div>
+      <h2>What should I prepare?</h2>
+      <div class="guide-grid">
+        <a href="#rent-relief-guide"><span class="guide-mark">⌂</span><span><strong>Rent relief</strong><small>View checklist</small></span><b>→</b></a>
+        <a href="#scholarship-guide"><span class="guide-mark">✳</span><span><strong>Scholarships</strong><small>View checklist</small></span><b>→</b></a>
+        <a href="#business-grant-guide"><span class="guide-mark">▣</span><span><strong>Business grants</strong><small>View checklist</small></span><b>→</b></a>
       </div>
-      <a class="primary-button explore-all" href="#programmes">Explore programmes <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="programmes container" id="programmes">
+      <div class="section-label">Featured programmes</div>
+      <div class="section-heading">
+        <h2>What would help you move forward?</h2>
+        <a href="#programmes">All programmes <span>→</span></a>
+      </div>
+      <div class="feature-stories">
+        <a class="feature-story business-story" href="#programmes">
+          <img src="assets/business-empowerment.jpeg" alt="IMPACTRA business empowerment programme">
+          <div><small>Business empowerment</small><h3>What would you invest in first?</h3><p>Maybe it’s the oven for your first batch of orders, or the extra stock that keeps customers coming back. Explore how IMPACTRA could help you take that next step.</p><strong>Explore business support →</strong></div>
+        </a>
+        <a class="feature-story" href="#remote-jobs">
+          <img src="assets/work-life.jpeg" alt="IMPACTRA Work Life programme">
+          <div><small>Work Life</small><h3>Work around your day</h3><p>Looking for work that fits around classes or caring for family? Explore part-time and full-time remote work options.</p><strong>Discover Work Life →</strong></div>
+        </a>
+        <a class="feature-story" href="#support">
+          <img src="assets/support.jpeg" alt="Support options for education, business, hospital bills and rent">
+          <div><small>Support options</small><h3>Need help? IMPACTRA is here.</h3><p>Facing a tuition deadline, a hospital bill or rent that’s due? Explore scholarships, medical and rent assistance, or business loan opportunities for your next step.</p><strong>Explore support options →</strong></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="choice-feature container">
+      <img src="assets/your-story.jpeg" alt="IMPACTRA connects people with support, opportunities and a caring community">
+      <div>
+        <div class="section-label">Your story, your choice</div>
+        <h2>Ask for help on your terms.</h2>
+        <p>Facing a hospital bill or a rent deadline? Choose how you’d like to reach people who may be able to help.</p>
+        <a href="#support"><span class="choice-symbol">▣</span><span><strong>Keep my request private</strong><small>Anonymous Aid lets sponsors review your bill privately.</small></span><b>›</b></a>
+        <a href="#support"><span class="choice-symbol">↗</span><span><strong>Reach a wider audience</strong><small>Visibility Boost helps share your appeal with your consent.</small></span><b>›</b></a>
+      </div>
+    </section>
+
+    <section class="daily-feature container" aria-labelledby="daily-title">
+      <div>
+        <div class="section-label">Daily support · Coming soon</div>
+        <h2 id="daily-title">Help with everyday expenses</h2>
+        <p>From transport fares to groceries, small expenses add up. IMPACTRA’s proposed Daily Support programme aims to help with these costs without requiring daily tasks.</p>
+        <p class="disclaimer">Funding, eligibility and the amounts shown on the flyer are still unconfirmed. Membership does not guarantee payment.</p>
+        <a class="text-link" href="#programmes">Explore daily support →</a>
+      </div>
+      <figure><img src="assets/daily-support.jpeg" alt="Proposed IMPACTRA Daily Support programme. Amounts are illustrative and unconfirmed."></figure>
+    </section>
+
+    <section class="why-feature container">
+      <div>
+        <div class="section-label">The member experience</div>
+        <h2>Why choose IMPACTRA?</h2>
+        <p>Whether you’re facing a bill or planning your next business move, you can explore your options in one place.</p>
+        <ul>
+          <li><span>♡</span><div><strong>Start with what you need</strong><small>Find help with rent, school fees or growing a small business.</small></div></li>
+          <li><span>▣</span><div><strong>Choose who sees your story</strong><small>Explore private sponsor support or a public appeal.</small></div></li>
+          <li><span>✓</span><div><strong>Know what’s included</strong><small>Compare membership fees and programme access before joining.</small></div></li>
+        </ul>
+        <a class="text-link" href="#plans">Compare plans →</a>
+      </div>
+      <img src="assets/why-impactra.jpeg" alt="IMPACTRA volunteer and programme priorities">
+    </section>
+
+    <section class="share-panel container">
+      <div><strong>Know someone who needs this?</strong><p>Send them this page so they can explore their options privately.</p></div>
+      <div class="share-actions">
+        <a id="shareWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp ↗</a>
+        <button type="button" id="copyPageLink">Copy link</button>
+        <span id="shareStatus" role="status"></span>
+      </div>
+    </section>
+
+    <section class="homepage-faq container">
+      <h2>Frequently asked questions</h2>
+      <details><summary>What is IMPACTRA?</summary><p>IMPACTRA is a humanitarian and social impact organisation that helps people find support for everyday needs, develop skills, look for work and grow small businesses.</p></details>
+      <details><summary>How do I join?</summary><p>Choose a membership plan, complete your profile details and follow the payment instructions. You can browse programmes before joining.</p></details>
+      <details><summary>What’s the difference between Magnate and Tycoon?</summary><p>Magnate provides access to selected programmes; Tycoon offers wider access. Review the current plan details before subscribing.</p></details>
+      <details><summary>How do I apply for rent relief?</summary><p>Review the requirements, prepare your location and rent details, and submit a request through the rent relief programme. Each request is reviewed.</p></details>
+      <details><summary>Can I get help with school fees or hospital bills?</summary><p>Explore scholarships for education costs. For a hospital bill or another expense you want to keep private, choose private aid.</p></details>
+      <details><summary>Will people see my story?</summary><p>Anonymous Aid keeps your request out of the public feed. Visibility Boost is shared only with your consent and after review.</p></details>
+      <details><summary>How do I apply for a business grant?</summary><p>Describe what you sell or plan to sell, how much you need and how the funds would help. Selection depends on eligibility and available sponsorship.</p></details>
+      <details><summary>How do I find work?</summary><p>Browse remote opportunities and review each role’s terms, application fee and requirements before applying. Payment does not guarantee a job.</p></details>
+      <details><summary>How do meal posts and food streaks work?</summary><p>Meal posts and streaks are reviewed separately. Any listed rewards depend on approval and plan limits.</p></details>
+      <details><summary>Does joining guarantee a bonus or financial support?</summary><p>No. Grants, aid and rewards depend on programme rules, approval and available funding. Only confirmed credits count toward your balance.</p></details>
+      <details><summary>Where do I check my application or request a withdrawal?</summary><p>Members can check My Requests for support applications and Wallet for funding decisions, rewards and payout requests.</p></details>
+      <details><summary>Can I help someone without joining?</summary><p>Explore the Donate page for current giving options. You can also refer someone for support with their permission.</p></details>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid container">
+      <div class="footer-brand"><a class="brand" href="#"><img src="assets/mark.png" alt=""><span>IMPACTRA</span></a><p>Igniting Potential. Transforming Lives.</p><a href="#get-app">Install app</a></div>
+      <div><strong>Discover</strong><a href="#about">About IMPACTRA Africa</a><a href="#programmes">Support programmes</a><a href="#remote-jobs">Remote jobs and Work Life</a><a href="#plans">Membership plans</a><a href="#donate">Donate to IMPACTRA</a></div>
+      <div><strong>Get started</strong><a href="#getting-started">Getting started</a><a href="#activities">Activities and rewards</a><a href="#get-app">Install the IMPACTRA app</a><a href="#faq">Frequently asked questions</a><a href="#rent-relief-guide">How to request rent relief</a><a href="#scholarship-guide">How to request help with school fees</a><a href="#business-grant-guide">How to prepare a business grant request</a></div>
+      <div><strong>Help &amp; trust</strong><a href="#scam-alert">Scam Alert</a><a href="#support">Contact support</a><a href="#payment-safety">Payment safety</a><a href="#privacy">Privacy notice</a><a href="#terms">Terms of use</a></div>
+    </div>
+    <div class="footer-bottom container"><span>© 2026 IMPACTRA Africa</span><a href="#privacy">Privacy</a><a href="#terms">Terms</a></div>
+  </footer>
 
   <section class="public-page" id="routePage" hidden></section>
 
@@ -119,6 +246,7 @@
     </div>
   </aside>
 
+  <a class="help-online" href="#support"><span></span>We are online</a>
   <a class="help-button" href="#support" aria-label="Contact support">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9 9 0 0 0-9 9v7a2 2 0 0 0 2 2h2v-7H5a7 7 0 0 1 14 0h-2v7h2v-1.2c0 1.2-1.8 2.2-3.8 2.2H14v2h1.2c3.3 0 5.8-1.8 5.8-4.2V11a9 9 0 0 0-9-9Z"/></svg>
   </a>
@@ -179,7 +307,7 @@
       <h2>Welcome, <span id="welcomeName"></span>!</h2>
       <p class="payment-intro">Use the account below to pay for your <strong id="paymentPlan"></strong> plan.</p>
       <div class="account-details">
-        <div><span>Bank</span><strong>Moniepoint MCB</strong></div>
+        <div><span>Bank</span><strong>Moniepoint MFB</strong></div>
         <div><span>Account number</span><strong id="accountNumber">9021814773</strong></div>
         <div><span>Account name</span><strong>Blessing Israel Okon</strong></div>
       </div>

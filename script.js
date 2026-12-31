@@ -6,6 +6,80 @@ const paymentStep = document.querySelector("#paymentStep");
 
 document.querySelector("#howButton").addEventListener("click", () => dialog.showModal());
 document.querySelector("#closeDialog").addEventListener("click", () => dialog.close());
+document.querySelectorAll("[data-open-how]").forEach((button) => {
+  button.addEventListener("click", () => dialog.showModal());
+});
+
+const introAudio = document.querySelector("#introAudio");
+const introPlay = document.querySelector("#introPlay");
+const introProgress = document.querySelector("#introProgress");
+const introNote = document.querySelector(".how-feature small");
+const heroAudioButton = document.querySelector(".hero-video");
+
+function updateIntroAudioControls() {
+  const duration = Number.isFinite(introAudio.duration) ? introAudio.duration : 419;
+  const elapsed = Math.floor(introAudio.currentTime);
+  const timestamp = `${Math.floor(elapsed / 60)}:${String(elapsed % 60).padStart(2, "0")}`;
+  introProgress.max = duration;
+  introProgress.value = elapsed;
+
+  if (introAudio.ended) {
+    introPlay.querySelector("span").textContent = "↺ Replay · 6:59";
+  } else if (introAudio.paused && elapsed > 0) {
+    introPlay.querySelector("span").textContent = `▶ Resume · ${timestamp}`;
+  } else if (!introAudio.paused) {
+    introPlay.querySelector("span").textContent = `Ⅱ Pause · ${timestamp}`;
+  } else {
+    introPlay.querySelector("span").textContent = "▶ Play · 6:59";
+  }
+
+  const heroPlayText = heroAudioButton.querySelector(".hero-video-play span");
+  heroPlayText.textContent = introAudio.paused ? (introAudio.ended ? "Replay" : "Play") : "Pause";
+  heroAudioButton.setAttribute("aria-label", `${introAudio.paused ? "Play" : "Pause"} how IMPACTRA works`);
+}
+
+async function toggleIntroAudio() {
+  if (!introAudio.paused) {
+    introAudio.pause();
+    return;
+  }
+
+  try {
+    await introAudio.play();
+    introNote.textContent = "Hear how to find support, explore opportunities and get started.";
+  } catch {
+    introNote.textContent = "Audio could not start. Tap Play to try again.";
+  }
+}
+
+introPlay.addEventListener("click", toggleIntroAudio);
+heroAudioButton.addEventListener("click", toggleIntroAudio);
+["play", "pause", "ended", "timeupdate", "durationchange"].forEach((eventName) => {
+  introAudio.addEventListener(eventName, updateIntroAudioControls);
+});
+introAudio.addEventListener("error", () => {
+  introNote.textContent = "The recording is unavailable right now.";
+});
+
+const tickerToggle = document.querySelector("#tickerToggle");
+tickerToggle.addEventListener("click", () => {
+  const paused = document.body.classList.toggle("benefits-paused");
+  tickerToggle.textContent = paused ? "▶" : "Ⅱ";
+  tickerToggle.setAttribute("aria-label", paused ? "Resume scrolling benefits" : "Pause scrolling benefits");
+});
+
+const shareUrl = window.location.href.split("#")[0];
+document.querySelector("#shareWhatsApp").href =
+  `https://wa.me/?text=${encodeURIComponent(`${document.title} · ${shareUrl}`)}`;
+document.querySelector("#copyPageLink").addEventListener("click", async () => {
+  const status = document.querySelector("#shareStatus");
+  try {
+    await navigator.clipboard.writeText(shareUrl);
+    status.textContent = "Link copied.";
+  } catch {
+    status.textContent = "Copying is unavailable here. Copy the page address from your browser.";
+  }
+});
 
 function hideCookie() {
   cookieCard.hidden = true;
@@ -121,7 +195,7 @@ const publicPages = {
     title: "Payment safety",
     intro: "Use the official payment process and keep your receipt until verification is complete.",
     cards: [
-      ["Verify the account", "Bank: Moniepoint MCB. Account: 9021814773. Name: Blessing Israel Okon."],
+      ["Verify the account", "Bank: Moniepoint MFB. Account: 9021814773. Name: Blessing Israel Okon."],
       ["Keep evidence", "Retain the bank receipt or transfer confirmation."],
       ["Report concerns", "Contact support immediately if payment instructions appear suspicious."]
     ]
@@ -297,8 +371,8 @@ signupForm.addEventListener("submit", (event) => {
   document.querySelector("#paymentPlan").textContent = plan;
   document.querySelector("#submissionSummary").innerHTML =
     `<strong>Your registration details</strong><br>` +
-    `Name: ${fullName}<br>Email: ${email}<br>Phone: ${phone}<br>` +
-    `Plan: ${plan}<br>Invitation code: ${invitationCode}`;
+    `Name: ${escapeHtml(fullName)}<br>Email: ${escapeHtml(email)}<br>Phone: ${escapeHtml(phone)}<br>` +
+    `Plan: ${escapeHtml(plan)}<br>Invitation code: ${escapeHtml(invitationCode)}`;
 
   signupForm.hidden = true;
   paymentStep.hidden = false;
