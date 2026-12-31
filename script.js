@@ -112,7 +112,7 @@ const publicPages = {
     title: "Scam alert",
     intro: "Always confirm the official address before making payment or sharing personal information.",
     cards: [
-      ["Official domain", "The official address is impactraafrica.com.ng."],
+      ["Official domain", "Use the official IMPACTRA website address shown in your browser and verify payment details before sending money."],
       ["Payment caution", "Confirm account and payment instructions directly with IMPACTRA."],
       ["Personal information", "Do not send passwords or sensitive documents to unknown accounts."]
     ]
@@ -212,7 +212,7 @@ function renderPublicPage(route) {
     cards = `<div class="guide-list" style="grid-column:1/-1">
       <details open><summary>What is IMPACTRA?</summary><p>IMPACTRA is a humanitarian and social impact organisation helping people access support, develop skills and build livelihoods.</p></details>
       <details><summary>How do I join?</summary><p>Choose Magnate or Tycoon, complete the signup form and follow the payment verification process.</p></details>
-      <details><summary>Which is the official website?</summary><p>The official domain is impactraafrica.com.ng. Always check the complete address before paying.</p></details>
+      <details><summary>Which is the official website?</summary><p>Use the IMPACTRA website address shown in your browser. Check it carefully before sharing information or making a payment.</p></details>
       <details><summary>Does membership guarantee support or earnings?</summary><p>No. Grants, aid, jobs and rewards remain subject to eligibility, approval and available funding.</p></details>
     </div>`;
   }
